@@ -1,0 +1,8 @@
+*.gb
+*.gbc
+*.sav
+*.ram
+*.state
+*.zip
+.DS_Store
+__pycache__/
